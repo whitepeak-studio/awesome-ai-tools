@@ -57,6 +57,7 @@ Each folder contains detailed descriptions, use cases, pros/cons, and API notes.
 - Runway Gen‑3 Alpha
 - Pika Labs
 - Luma Dream Machine
+- [LobbyClip](https://www.lobbyclip.com/) — Short Hotel Lobby-style AI duo videos from two uploaded photos
 
 📂 `/video-ai`
 
